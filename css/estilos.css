@@ -1,0 +1,142 @@
+/* 🎨 Paleta Clínica Vitalis */
+:root {
+    --vitalis-verde: #186443;
+    --vitalis-verde-claro: #51c393;
+    --vitalis-verde-pastel: #ace2cb;
+    --vitalis-verde-gris: #60967e;
+  }
+  
+  /* ===================== */
+  /* HEADER & NAVBAR       */
+  /* ===================== */
+  .bg-vitalis {
+    background-color: var(--vitalis-verde) !important;
+  }
+  
+  .bg-vitalis-dark {
+    background-color: var(--vitalis-verde-gris) !important;
+  }
+  
+  .bg-vitalis-light {
+    background-color: var(--vitalis-verde-pastel) !important;
+  }
+  
+  .text-vitalis {
+    color: var(--vitalis-verde) !important;
+  }
+  
+  .text-vitalis-dark {
+    color: var(--vitalis-verde-gris) !important;
+  }
+  
+  /* Logo dentro de header */
+  header img {
+    max-height: 180px;
+    margin: 0 auto;
+    
+  }
+  
+  /* ===================== */
+  /* BOTONES               */
+  /* ===================== */
+  .btn-vitalis {
+    background-color: var(--vitalis-verde-claro);
+    border: none;
+    color: #fff;
+    font-weight: 500;
+    transition: 0.3s;
+  }
+  .btn-vitalis:hover {
+    background-color: var(--vitalis-verde);
+    color: #fff;
+  }
+  
+  /* ===================== */
+  /* CARRUSEL              */
+  /* ===================== */
+  .carousel-img {
+    height: 530px;
+    object-fit: cover;
+  }
+  @media (max-width: 768px) {
+    .carousel-img {
+      height: 370px;
+    }
+  }
+  
+  /* ===================== */
+  /* TARJETAS ESPECIALIDAD */
+  /* ===================== */
+  .card {
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  }
+  .card-title {
+    font-weight: 600;
+    color: var(--vitalis-verde);
+  }
+  .card-body {
+    padding: 1.5rem;
+    text-align: center;
+  }
+  .especialidad-img {
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  /* ===================== */
+  /* FOOTER                */
+  /* ===================== */
+  footer {
+    font-size: 0.9rem;
+  }
+  
+  /* ===================== */
+/* TABLA DE CITAS        */
+/* ===================== */
+.table-vitalis thead {
+    background-color: var(--vitalis-verde);
+    color: #fff;
+  }
+  
+  .table-vitalis tbody tr:hover {
+    background-color: var(--vitalis-verde-pastel);
+    transition: 0.3s;
+  }
+  
+  .table-vitalis th, 
+  .table-vitalis td {
+    padding: 0.9rem;
+    vertical-align: middle;
+  }
+  /* ===================== */
+/* FORMULARIOS RESERVA   */
+/* ===================== */
+form label {
+    font-weight: 500;
+    color: var(--vitalis-verde);
+  }
+  
+  form .form-control, 
+  form .form-select {
+    border-radius: 8px;
+    border: 1px solid var(--vitalis-verde-gris);
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+  
+  form .form-control:focus, 
+  form .form-select:focus {
+    border-color: var(--vitalis-verde-claro);
+    box-shadow: 0 0 0 0.2rem rgba(24, 100, 67, 0.25);
+  }
+  
+  /* Confirmación */
+  #mensajeConfirmacion {
+    font-weight: 500;
+  }
+  
